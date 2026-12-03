@@ -1,0 +1,391 @@
+===== START Thu Dec  3 15:28:22 CST 2026 =====
+device=cpu  threads=8  seed=2026
+== SE-CNN with augmentation ==
+SE-CNN params = 1.820M
+split: train=45000  val=5000  test=10000  batch=128
+[secnn_aug] epoch 1/30  train 1.8123/37.78%  val 1.5155/52.68%  best 52.68%@1  115.6s
+[secnn_aug] epoch 2/30  train 1.5387/52.56%  val 1.3791/60.02%  best 60.02%@2  118.5s
+[secnn_aug] epoch 3/30  train 1.4155/59.08%  val 1.2330/67.08%  best 67.08%@3  121.5s
+[secnn_aug] epoch 4/30  train 1.3311/63.17%  val 1.2202/67.08%  best 67.08%@3  146.6s
+[secnn_aug] epoch 5/30  train 1.2628/66.47%  val 1.0923/74.40%  best 74.40%@5  112.6s
+[secnn_aug] epoch 6/30  train 1.1991/69.58%  val 1.0229/77.38%  best 77.38%@6  120.0s
+[secnn_aug] epoch 7/30  train 1.1435/72.50%  val 1.0133/77.52%  best 77.52%@7  123.9s
+[secnn_aug] epoch 8/30  train 1.1010/74.31%  val 0.9674/79.84%  best 79.84%@8  121.5s
+[secnn_aug] epoch 9/30  train 1.0667/75.68%  val 0.9314/81.02%  best 81.02%@9  109.2s
+[secnn_aug] epoch 10/30  train 1.0351/77.39%  val 0.8873/83.54%  best 83.54%@10  112.9s
+[secnn_aug] epoch 11/30  train 1.0059/78.84%  val 0.8824/83.84%  best 83.84%@11  111.3s
+[secnn_aug] epoch 12/30  train 0.9868/79.57%  val 0.8703/84.38%  best 84.38%@12  124.4s
+[secnn_aug] epoch 13/30  train 0.9574/80.93%  val 0.8511/84.94%  best 84.94%@13  118.4s
+[secnn_aug] epoch 14/30  train 0.9423/81.51%  val 0.8274/86.38%  best 86.38%@14  124.0s
+[secnn_aug] epoch 15/30  train 0.9239/82.36%  val 0.8102/87.08%  best 87.08%@15  125.8s
+[secnn_aug] epoch 16/30  train 0.9129/82.74%  val 0.8078/86.70%  best 87.08%@15  130.3s
+[secnn_aug] epoch 17/30  train 0.8957/83.74%  val 0.7915/87.62%  best 87.62%@17  119.3s
+[secnn_aug] epoch 18/30  train 0.8808/84.26%  val 0.7817/88.32%  best 88.32%@18  114.9s
+[secnn_aug] epoch 19/30  train 0.8720/84.70%  val 0.7807/88.24%  best 88.32%@18  114.0s
+[secnn_aug] epoch 20/30  train 0.8566/85.26%  val 0.7741/88.30%  best 88.32%@18  123.4s
+[secnn_aug] epoch 21/30  train 0.8469/85.82%  val 0.7708/88.06%  best 88.32%@18  113.3s
+[secnn_aug] epoch 22/30  train 0.8355/86.36%  val 0.7632/88.82%  best 88.82%@22  113.2s
+[secnn_aug] epoch 23/30  train 0.8304/86.34%  val 0.7540/88.98%  best 88.98%@23  113.1s
+[secnn_aug] epoch 24/30  train 0.8185/87.03%  val 0.7531/89.30%  best 89.30%@24  111.7s
+[secnn_aug] epoch 25/30  train 0.8148/87.10%  val 0.7471/89.32%  best 89.32%@25  110.4s
+[secnn_aug] epoch 26/30  train 0.8111/87.40%  val 0.7486/89.40%  best 89.40%@26  119.0s
+[secnn_aug] epoch 27/30  train 0.8065/87.43%  val 0.7477/89.46%  best 89.46%@27  115.2s
+[secnn_aug] epoch 28/30  train 0.8045/87.51%  val 0.7463/89.32%  best 89.46%@27  109.6s
+[secnn_aug] epoch 29/30  train 0.8038/87.64%  val 0.7456/89.54%  best 89.54%@29  108.5s
+[secnn_aug] epoch 30/30  train 0.8007/87.82%  val 0.7429/89.50%  best 89.54%@29  110.2s
+[secnn_aug] test acc = 88.99%  (8899/10000)
+    飞机(airplane): 90.50%
+    汽车(automobile): 95.90%
+    鸟(bird): 81.70%
+    猫(cat): 72.10%
+    鹿(deer): 90.60%
+    狗(dog): 85.00%
+    青蛙(frog): 92.80%
+    马(horse): 92.70%
+    船(ship): 94.50%
+    卡车(truck): 94.10%
+/workspace/ai-homework3-cifar10/engine.py:394: UserWarning: Glyph 10007 (\N{BALLOT X}) missing from font(s) Noto Sans CJK JP.
+  fig.tight_layout()
+/workspace/ai-homework3-cifar10/engine.py:395: UserWarning: Glyph 10007 (\N{BALLOT X}) missing from font(s) Noto Sans CJK JP.
+  fig.savefig(path)
+{
+  "seed": 2026,
+  "device": "cpu",
+  "models": {
+    "secnn_aug": {
+      "test_acc": 0.8899,
+      "per_class_acc": {
+        "airplane": 0.905,
+        "automobile": 0.959,
+        "bird": 0.817,
+        "cat": 0.721,
+        "deer": 0.906,
+        "dog": 0.85,
+        "frog": 0.928,
+        "horse": 0.927,
+        "ship": 0.945,
+        "truck": 0.941
+      },
+      "per_class_acc_cn": {
+        "飞机": 0.905,
+        "汽车": 0.959,
+        "鸟": 0.817,
+        "猫": 0.721,
+        "鹿": 0.906,
+        "狗": 0.85,
+        "青蛙": 0.928,
+        "马": 0.927,
+        "船": 0.945,
+        "卡车": 0.941
+      },
+      "best_val_acc": 0.8954,
+      "best_epoch": 29,
+      "stopped_epoch": 30,
+      "total_train_sec": 3534.711946964264,
+      "n_correct": 8899,
+      "n_wrong": 1101
+    }
+  }
+}
+done.
+===== secnn_aug DONE Thu Dec  3 16:27:38 CST 2026 =====
+device=cpu  threads=8  seed=2026
+== SE-CNN without augmentation ==
+[secnn_noaug] epoch 1/30  train 1.6788/44.73%  val 1.4048/58.70%  best 58.70%@1  87.1s
+[secnn_noaug] epoch 2/30  train 1.4004/59.73%  val 1.2743/65.20%  best 65.20%@2  730.5s
+[secnn_noaug] epoch 3/30  train 1.2764/65.78%  val 1.1301/72.42%  best 72.42%@3  119.3s
+[secnn_noaug] epoch 4/30  train 1.1815/70.55%  val 1.0785/74.70%  best 74.70%@4  100.3s
+[secnn_noaug] epoch 5/30  train 1.1037/74.30%  val 1.0000/78.50%  best 78.50%@5  96.1s
+[secnn_noaug] epoch 6/30  train 1.0384/77.23%  val 0.9433/80.44%  best 80.44%@6  509.2s
+[secnn_noaug] epoch 7/30  train 0.9784/80.32%  val 0.9256/81.68%  best 81.68%@7  116.5s
+[secnn_noaug] epoch 8/30  train 0.9366/82.11%  val 0.8777/84.22%  best 84.22%@8  117.1s
+[secnn_noaug] epoch 9/30  train 0.8955/83.94%  val 0.8632/84.52%  best 84.52%@9  371.4s
+[secnn_noaug] epoch 10/30  train 0.8607/85.44%  val 0.8435/84.96%  best 84.96%@10  131.0s
+[secnn_noaug] epoch 11/30  train 0.8314/86.72%  val 0.8386/85.74%  best 85.74%@11  546.7s
+[secnn_noaug] epoch 12/30  train 0.7992/88.10%  val 0.8349/85.76%  best 85.76%@12  114.2s
+[secnn_noaug] epoch 13/30  train 0.7754/89.44%  val 0.8127/87.06%  best 87.06%@13  99.0s
+[secnn_noaug] epoch 14/30  train 0.7473/90.54%  val 0.8065/86.98%  best 87.06%@13  95.6s
+[secnn_noaug] epoch 15/30  train 0.7230/91.63%  val 0.7956/87.38%  best 87.38%@15  636.2s
+[secnn_noaug] epoch 16/30  train 0.7079/92.41%  val 0.7839/88.14%  best 88.14%@16  1021.7s
+[secnn_noaug] epoch 17/30  train 0.6867/93.41%  val 0.7848/88.42%  best 88.42%@17  686.4s
+[secnn_noaug] epoch 18/30  train 0.6700/94.13%  val 0.7843/88.16%  best 88.42%@17  103.8s
+[secnn_noaug] epoch 19/30  train 0.6542/94.69%  val 0.7784/88.36%  best 88.42%@17  979.3s
+[secnn_noaug] epoch 20/30  train 0.6382/95.42%  val 0.7714/88.86%  best 88.86%@20  119.3s
+[secnn_noaug] epoch 21/30  train 0.6284/95.94%  val 0.7709/88.84%  best 88.86%@20  111.9s
+[secnn_noaug] epoch 22/30  train 0.6200/96.25%  val 0.7709/88.82%  best 88.86%@20  104.3s
+[secnn_noaug] epoch 23/30  train 0.6097/96.78%  val 0.7661/88.94%  best 88.94%@23  318.3s
+[secnn_noaug] epoch 24/30  train 0.6014/97.08%  val 0.7683/88.96%  best 88.96%@24  98.4s
+[secnn_noaug] epoch 25/30  train 0.5964/97.36%  val 0.7658/89.22%  best 89.22%@25  116.2s
+[secnn_noaug] epoch 26/30  train 0.5930/97.44%  val 0.7668/88.96%  best 89.22%@25  98.8s
+[secnn_noaug] epoch 27/30  train 0.5893/97.67%  val 0.7653/89.28%  best 89.28%@27  99.9s
+[secnn_noaug] epoch 28/30  train 0.5870/97.77%  val 0.7662/89.32%  best 89.32%@28  95.0s
+[secnn_noaug] epoch 29/30  train 0.5853/97.87%  val 0.7647/89.44%  best 89.44%@29  84.9s
+[secnn_noaug] epoch 30/30  train 0.5846/97.88%  val 0.7660/89.56%  best 89.56%@30  227.7s
+[secnn_noaug] test acc = 88.59%  (8859/10000)
+    飞机(airplane): 90.50%
+    汽车(automobile): 94.50%
+    鸟(bird): 81.80%
+    猫(cat): 76.80%
+    鹿(deer): 89.50%
+    狗(dog): 80.60%
+    青蛙(frog): 94.00%
+    马(horse): 91.40%
+    船(ship): 93.50%
+    卡车(truck): 93.30%
+/workspace/ai-homework3-cifar10/engine.py:394: UserWarning: Glyph 10007 (\N{BALLOT X}) missing from font(s) Noto Sans CJK JP.
+  fig.savefig(path)
+/workspace/ai-homework3-cifar10/engine.py:395: UserWarning: Glyph 10007 (\N{BALLOT X}) missing from font(s) Noto Sans CJK JP.
+  plt.close(fig)
+{
+  "seed": 2026,
+  "device": "cpu",
+  "models": {
+    "secnn_noaug": {
+      "test_acc": 0.8859,
+      "per_class_acc": {
+        "airplane": 0.905,
+        "automobile": 0.945,
+        "bird": 0.818,
+        "cat": 0.768,
+        "deer": 0.895,
+        "dog": 0.806,
+        "frog": 0.94,
+        "horse": 0.914,
+        "ship": 0.935,
+        "truck": 0.933
+      },
+      "per_class_acc_cn": {
+        "飞机": 0.905,
+        "汽车": 0.945,
+        "鸟": 0.818,
+        "猫": 0.768,
+        "鹿": 0.895,
+        "狗": 0.806,
+        "青蛙": 0.94,
+        "马": 0.914,
+        "船": 0.935,
+        "卡车": 0.933
+      },
+      "best_val_acc": 0.8956,
+      "best_epoch": 30,
+      "stopped_epoch": 30,
+      "total_train_sec": 8139.094812870026,
+      "n_correct": 8859,
+      "n_wrong": 1141
+    }
+  }
+}
+done.
+===== secnn_noaug DONE Thu Dec  3 18:43:36 CST 2026 =====
+device=cpu  threads=8  seed=2026
+== MobileNetV2 fine-tune ==
+Downloading: "https://download.pytorch.org/models/mobilenet_v2-b0353104.pth" to /home/box/.cache/torch/hub/checkpoints/mobilenet_v2-b0353104.pth
+  0%|          | 0.00/13.6M [00:00<?, ?B/s]100%|██████████| 13.6M/13.6M [00:00<00:00, 247MB/s]
+MobileNetV2 params = 2.237M
+[mobilenet] epoch 1/8  train 1.1067/73.64%  val 0.8379/85.48%  best 85.48%@1  1175.7s
+[mobilenet] epoch 2/8  train 0.9030/82.89%  val 0.7796/88.22%  best 88.22%@2  126.6s
+[mobilenet] epoch 3/8  train 0.8381/85.44%  val 0.7473/89.58%  best 89.58%@3  110.1s
+[mobilenet] epoch 4/8  train 0.7900/87.64%  val 0.7312/90.46%  best 90.46%@4  111.0s
+[mobilenet] epoch 5/8  train 0.7452/89.64%  val 0.7033/91.46%  best 91.46%@5  692.7s
+[mobilenet] epoch 6/8  train 0.7166/90.84%  val 0.6963/91.76%  best 91.76%@6  772.4s
+[mobilenet] epoch 7/8  train 0.6892/92.04%  val 0.6754/92.56%  best 92.56%@7  1002.3s
+[mobilenet] epoch 8/8  train 0.6739/92.59%  val 0.6691/92.90%  best 92.90%@8  322.7s
+[mobilenet] test acc = 91.77%  (9177/10000)
+    飞机(airplane): 93.10%
+    汽车(automobile): 96.80%
+    鸟(bird): 89.50%
+    猫(cat): 78.50%
+    鹿(deer): 94.60%
+    狗(dog): 86.30%
+    青蛙(frog): 94.80%
+    马(horse): 94.10%
+    船(ship): 95.80%
+    卡车(truck): 94.20%
+{
+  "seed": 2026,
+  "device": "cpu",
+  "models": {
+    "mobilenet": {
+      "test_acc": 0.9177,
+      "per_class_acc": {
+        "airplane": 0.931,
+        "automobile": 0.968,
+        "bird": 0.895,
+        "cat": 0.785,
+        "deer": 0.946,
+        "dog": 0.863,
+        "frog": 0.948,
+        "horse": 0.941,
+        "ship": 0.958,
+        "truck": 0.942
+      },
+      "per_class_acc_cn": {
+        "飞机": 0.931,
+        "汽车": 0.968,
+        "鸟": 0.895,
+        "猫": 0.785,
+        "鹿": 0.946,
+        "狗": 0.863,
+        "青蛙": 0.948,
+        "马": 0.941,
+        "船": 0.958,
+        "卡车": 0.942
+      },
+      "best_val_acc": 0.929,
+      "best_epoch": 8,
+      "stopped_epoch": 8,
+      "total_train_sec": 4314.704031944275,
+      "n_correct": 9177,
+      "n_wrong": 823
+    }
+  }
+}
+done.
+===== mobilenet DONE Thu Dec  3 20:03:47 CST 2026 =====
+device=cpu  threads=8  seed=2026
+== SE-CNN with augmentation ==
+SE-CNN params = 1.820M
+split: train=45000  val=5000  test=10000  batch=128
+[secnn_aug] test acc = 88.99%  (8899/10000)
+    飞机(airplane): 90.50%
+    汽车(automobile): 95.90%
+    鸟(bird): 81.70%
+    猫(cat): 72.10%
+    鹿(deer): 90.60%
+    狗(dog): 85.00%
+    青蛙(frog): 92.80%
+    马(horse): 92.70%
+    船(ship): 94.50%
+    卡车(truck): 94.10%
+== SE-CNN without augmentation ==
+[secnn_noaug] test acc = 88.59%  (8859/10000)
+    飞机(airplane): 90.50%
+    汽车(automobile): 94.50%
+    鸟(bird): 81.80%
+    猫(cat): 76.80%
+    鹿(deer): 89.50%
+    狗(dog): 80.60%
+    青蛙(frog): 94.00%
+    马(horse): 91.40%
+    船(ship): 93.50%
+    卡车(truck): 93.30%
+== MobileNetV2 fine-tune ==
+MobileNetV2 params = 2.237M
+[mobilenet] test acc = 91.77%  (9177/10000)
+    飞机(airplane): 93.10%
+    汽车(automobile): 96.80%
+    鸟(bird): 89.50%
+    猫(cat): 78.50%
+    鹿(deer): 94.60%
+    狗(dog): 86.30%
+    青蛙(frog): 94.80%
+    马(horse): 94.10%
+    船(ship): 95.80%
+    卡车(truck): 94.20%
+{
+  "seed": 2026,
+  "device": "cpu",
+  "models": {
+    "secnn_aug": {
+      "test_acc": 0.8899,
+      "per_class_acc": {
+        "airplane": 0.905,
+        "automobile": 0.959,
+        "bird": 0.817,
+        "cat": 0.721,
+        "deer": 0.906,
+        "dog": 0.85,
+        "frog": 0.928,
+        "horse": 0.927,
+        "ship": 0.945,
+        "truck": 0.941
+      },
+      "per_class_acc_cn": {
+        "飞机": 0.905,
+        "汽车": 0.959,
+        "鸟": 0.817,
+        "猫": 0.721,
+        "鹿": 0.906,
+        "狗": 0.85,
+        "青蛙": 0.928,
+        "马": 0.927,
+        "船": 0.945,
+        "卡车": 0.941
+      },
+      "best_val_acc": 0.8954,
+      "best_epoch": 29,
+      "stopped_epoch": 30,
+      "total_train_sec": 3534.711946964264,
+      "n_correct": 8899,
+      "n_wrong": 1101
+    },
+    "secnn_noaug": {
+      "test_acc": 0.8859,
+      "per_class_acc": {
+        "airplane": 0.905,
+        "automobile": 0.945,
+        "bird": 0.818,
+        "cat": 0.768,
+        "deer": 0.895,
+        "dog": 0.806,
+        "frog": 0.94,
+        "horse": 0.914,
+        "ship": 0.935,
+        "truck": 0.933
+      },
+      "per_class_acc_cn": {
+        "飞机": 0.905,
+        "汽车": 0.945,
+        "鸟": 0.818,
+        "猫": 0.768,
+        "鹿": 0.895,
+        "狗": 0.806,
+        "青蛙": 0.94,
+        "马": 0.914,
+        "船": 0.935,
+        "卡车": 0.933
+      },
+      "best_val_acc": 0.8956,
+      "best_epoch": 30,
+      "stopped_epoch": 30,
+      "total_train_sec": 8139.094812870026,
+      "n_correct": 8859,
+      "n_wrong": 1141
+    },
+    "mobilenet": {
+      "test_acc": 0.9177,
+      "per_class_acc": {
+        "airplane": 0.931,
+        "automobile": 0.968,
+        "bird": 0.895,
+        "cat": 0.785,
+        "deer": 0.946,
+        "dog": 0.863,
+        "frog": 0.948,
+        "horse": 0.941,
+        "ship": 0.958,
+        "truck": 0.942
+      },
+      "per_class_acc_cn": {
+        "飞机": 0.931,
+        "汽车": 0.968,
+        "鸟": 0.895,
+        "猫": 0.785,
+        "鹿": 0.946,
+        "狗": 0.863,
+        "青蛙": 0.948,
+        "马": 0.941,
+        "船": 0.958,
+        "卡车": 0.942
+      },
+      "best_val_acc": 0.929,
+      "best_epoch": 8,
+      "stopped_epoch": 8,
+      "total_train_sec": 4314.704031944275,
+      "n_correct": 9177,
+      "n_wrong": 823
+    }
+  }
+}
+done.
+===== ALL DONE Thu Dec  3 20:04:28 CST 2026 =====

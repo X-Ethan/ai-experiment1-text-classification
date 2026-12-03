@@ -1,0 +1,105 @@
+{
+  "seed": 2026,
+  "device": "cpu",
+  "models": {
+    "secnn_aug": {
+      "test_acc": 0.8899,
+      "per_class_acc": {
+        "airplane": 0.905,
+        "automobile": 0.959,
+        "bird": 0.817,
+        "cat": 0.721,
+        "deer": 0.906,
+        "dog": 0.85,
+        "frog": 0.928,
+        "horse": 0.927,
+        "ship": 0.945,
+        "truck": 0.941
+      },
+      "per_class_acc_cn": {
+        "飞机": 0.905,
+        "汽车": 0.959,
+        "鸟": 0.817,
+        "猫": 0.721,
+        "鹿": 0.906,
+        "狗": 0.85,
+        "青蛙": 0.928,
+        "马": 0.927,
+        "船": 0.945,
+        "卡车": 0.941
+      },
+      "best_val_acc": 0.8954,
+      "best_epoch": 29,
+      "stopped_epoch": 30,
+      "total_train_sec": 3534.711946964264,
+      "n_correct": 8899,
+      "n_wrong": 1101
+    },
+    "secnn_noaug": {
+      "test_acc": 0.8859,
+      "per_class_acc": {
+        "airplane": 0.905,
+        "automobile": 0.945,
+        "bird": 0.818,
+        "cat": 0.768,
+        "deer": 0.895,
+        "dog": 0.806,
+        "frog": 0.94,
+        "horse": 0.914,
+        "ship": 0.935,
+        "truck": 0.933
+      },
+      "per_class_acc_cn": {
+        "飞机": 0.905,
+        "汽车": 0.945,
+        "鸟": 0.818,
+        "猫": 0.768,
+        "鹿": 0.895,
+        "狗": 0.806,
+        "青蛙": 0.94,
+        "马": 0.914,
+        "船": 0.935,
+        "卡车": 0.933
+      },
+      "best_val_acc": 0.8956,
+      "best_epoch": 30,
+      "stopped_epoch": 30,
+      "total_train_sec": 8139.094812870026,
+      "n_correct": 8859,
+      "n_wrong": 1141
+    },
+    "mobilenet": {
+      "test_acc": 0.9177,
+      "per_class_acc": {
+        "airplane": 0.931,
+        "automobile": 0.968,
+        "bird": 0.895,
+        "cat": 0.785,
+        "deer": 0.946,
+        "dog": 0.863,
+        "frog": 0.948,
+        "horse": 0.941,
+        "ship": 0.958,
+        "truck": 0.942
+      },
+      "per_class_acc_cn": {
+        "飞机": 0.931,
+        "汽车": 0.968,
+        "鸟": 0.895,
+        "猫": 0.785,
+        "鹿": 0.946,
+        "狗": 0.863,
+        "青蛙": 0.948,
+        "马": 0.941,
+        "船": 0.958,
+        "卡车": 0.942
+      },
+      "best_val_acc": 0.929,
+      "best_epoch": 8,
+      "stopped_epoch": 8,
+      "total_train_sec": 4314.704031944275,
+      "n_correct": 9177,
+      "n_wrong": 823
+    }
+  }
+}
